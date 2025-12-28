@@ -1,0 +1,7 @@
+INDEX VERSION 1.134+C:\Users\User\Documents\oop\certif java\Tp11\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+250109122.index
+2425145697.index
+3884710391.index
+2045733972.index
+2548108664.index
